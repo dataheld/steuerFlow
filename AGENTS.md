@@ -1,4 +1,3 @@
-<!-- nullkomma:agents:start -->
 ## nullkomma
 
 This project's development environment comes from [nullkomma](https://github.com/dataheld/nullkomma).
@@ -20,6 +19,6 @@ Check your work locally, from fastest to strictest:
    `nk flake-check` runs all checks sandboxed, as CI does,
    and sees only files that Git tracks: `git add` new files first.
 
-Skills for nullkomma itself are in `.agents/skills/nk-*`;
-if they are missing, run `nk generate-files`.
-<!-- nullkomma:agents:end -->
+Skills for nullkomma itself are in `.agents/skills/nk-*`,
+and for Claude Code in `.claude/skills/nk-*`;
+if they are missing, run `nk link-files`.
