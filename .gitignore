@@ -12,6 +12,8 @@ result-*
 .playwright-mcp/
 /.agents/skills/nk-audit-output
 /.agents/skills/nk-upgrade
+/.claude/skills/nk-audit-output
+/.claude/skills/nk-upgrade
 /.mcp.json
 /.nvim.lua
 /.vscode/extensions.json

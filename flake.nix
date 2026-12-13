@@ -32,7 +32,6 @@
       };
       # typos only supports English, not the site's German prose and node names.
       perSystem.treefmt.settings.formatter.typos.excludes = [
-        "README.md"
         "index.qmd"
         "diagrams/*.mmd"
       ];
