@@ -30,6 +30,18 @@
           }
         ];
       };
+      # Adopts the Worker deployed before cloudflare_worker;
+      # drop after one deploy.
+      perSystem.terranix.terranixConfigurations.deploy.modules = [
+        {
+          import = [
+            {
+              to = "cloudflare_worker.site";
+              id = "\${var.account_id}/steuerflow";
+            }
+          ];
+        }
+      ];
       # typos only supports English, not the site's German prose and node names.
       perSystem.treefmt.settings.formatter.typos.excludes = [
         "index.qmd"
